@@ -39,7 +39,8 @@ https://github.com/efeketket/ketkets-player-shops/assets/117019767/11beba05-896a
 ### UNINSTALL
 /function ketket_shops:uninstall
 
-### If you want to remove other players shops you need admin permission 
+### ADMİN PERM
+If you want to remove other players shops you need admin permission 
 /function ketket_shops:admin/madeadmin
 /function ketket_shops:admin/removeadmin
 
