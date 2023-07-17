@@ -6,6 +6,8 @@ Minecraft Quality of Life datapack based on vanilla. Working with 1.20 - 1.19.4
 * Without permission, players cant change anything to other player shops. (break,withdraw,store etc.)
 
 ![guitoolwithbg](https://github.com/efeketket/ketkets-player-shops/assets/117019767/604f3c31-dbfd-440e-87de-16277838564b)
+
+## TOOLS & CRAFTİNG
 ![imgfav1](https://github.com/efeketket/ketkets-player-shops/assets/117019767/8e8832e8-3b8f-4e72-8035-4e35cfcf00f7)
 
 
