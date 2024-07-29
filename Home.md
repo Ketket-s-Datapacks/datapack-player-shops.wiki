@@ -21,7 +21,8 @@ https://github.com/efeketket/ketkets-player-shops/assets/117019767/f739419d-7ba1
 ## **MANAGİNG SHOP**
 https://github.com/efeketket/ketkets-player-shops/assets/117019767/ff88b156-8c7d-40bb-9c36-82682056e409
 
-
+## **CREATING ADMIN SHOP**
+https://github.com/user-attachments/assets/a82ccf8d-175d-4e92-a3de-ee273a66c1c6
 
 ## **BUYİNG İTEM**
 https://github.com/efeketket/ketkets-player-shops/assets/117019767/a16210d4-820d-477e-a62a-a11020a1384b
