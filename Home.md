@@ -1,5 +1,5 @@
 # KETKET'S PLAYER SHOPS - Sell in style!
-Minecraft Quality of Life datapack based on vanilla. Working with 1.20 - 1.19.4
+Minecraft Quality of Life datapack based on vanilla. Working with 1.20 - 1.21!
 
 * With this datapack, you can easily create your own shops and can customize it to your own style.
 * You can sell every item to players for every item you want.
