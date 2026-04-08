@@ -29,6 +29,8 @@ https://github.com/efeketket/ketkets-player-shops/assets/117019767/a16210d4-820d
 * Hold the payment on your main hand and Right click to player shop.
 * To learn product details, Shift+Right Click to player shop.
 
+## **CRAFTING**
+<img width="490" height="274" alt="craftingshop" src="https://github.com/user-attachments/assets/9775e0dd-9f25-4865-be0e-a3abc092e481" />
 
 
 ## **CUSTOMIZING SHOP LOOKİNG**
